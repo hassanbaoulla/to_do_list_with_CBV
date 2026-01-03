@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h1>Todo List</h1>
+    {% for object in object_list %}
+        <div>
+            <h2>{{ object.title }}</h2>
+            <p>{{ object.description }}</p>
+        </div>
+        <hr>
+        {% empty %} 
+        <p>No todos available.</p>
+    
+    {% endfor %}
+{% endblock %}
